@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "declawrean"
+version = "0.1.0"
+description = "OpenClaw Time Machine — backup & restore for OpenClaw configurations"
+readme = "SKILL.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = ["openclaw", "backup", "restore", "gitea", "snapshot"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: System :: Archiving :: Backup",
+]
+dependencies = [
+    "click>=8.0",
+    "requests>=2.28",
+]
+
+[project.scripts]
+declawrean = "declawrean.cli:cli"
+
+[project.urls]
+Source = "https://clawhub.ai/skills/declawrean"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["declawrean*"]
+
+[tool.setuptools.package-data]
+declawrean = ["py.typed"]

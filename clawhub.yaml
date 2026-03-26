@@ -1,0 +1,33 @@
+# clawhub.yaml — ClawHub publish metadata for DeClawrean
+# Used when publishing: clawhub publish . --slug declawrean --name "DeClawrean" --version <ver>
+
+slug: declawrean
+name: DeClawrean
+description: >
+  OpenClaw Time Machine — backup and restore OpenClaw configurations.
+  Snapshots ~/.openclaw/ to a self-hosted Gitea instance with optional
+  GitHub mirror. Full CLI with backup, restore, list, schedule, and status.
+
+# Publish tags (semver version tags)
+tags:
+  - latest
+
+# License
+license: MIT
+
+# Maintainer
+author: Sefe
+
+# Minimum Python version required
+requires_python: ">=3.10"
+
+# Dependencies that must be installed for this skill's CLI
+cli_dependencies:
+  - "click>=8.0"
+  - "requests"
+
+# How the CLI is installed
+install:
+  method: pip
+  entry_point: declawrean
+  script: install.sh

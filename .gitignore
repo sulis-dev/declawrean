@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+
+# DeClawrean user config (never commit this — contains tokens)
+.declawrean/
+
+# Snapshot archives
+*.tar.gz
+
+# OS
+.DS_Store
+Thumbs.db
